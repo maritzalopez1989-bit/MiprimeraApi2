@@ -1,0 +1,6 @@
+@MiprimeraApi2_HostAddress = http://localhost:5074
+
+GET {{MiprimeraApi2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
